@@ -1,0 +1,30 @@
+X-9 BASS SYNTH COMPRESSOR - Windows (64-bit)
+============================================
+
+VST3 PLUGIN
+  1. Copy the whole "X-9 Bass Synth Compressor.vst3" folder to:
+       C:\Program Files\Common Files\VST3\
+     (Windows will ask for administrator permission - click Continue.)
+  2. In your DAW, rescan plugins. X-9 appears as an effect (Fx / Dynamics).
+     Put it on your bass track.
+
+SIDECHAIN
+  The plug-in has a second (sidechain) input. Route a kick to it in your DAW and set
+  SOURCE to EXTERNAL to duck the bass under the kick (preset "808 KICK DUCK").
+
+STANDALONE
+  Double-click "X-9 Bass Synth Compressor.exe" - no install needed.
+  Click "Options" (top-left) -> "Audio/MIDI Settings..." to choose your audio input
+  and output.
+
+  Windows may show "Windows protected your PC" the first time, because the app
+  isn't signed with a paid code-signing certificate. Click "More info" ->
+  "Run anyway". This only happens once.
+
+PRESETS
+  Saved presets:   %APPDATA%\X-9 Bass Synth Compressor\Presets
+  (paste into the Explorer address bar). The Standalone and the VST3 share them.
+
+LICENSE
+  X-9 Bass Synth Compressor is free, open-source software under the GNU AGPL v3.0 or
+  later (see LICENSE.txt).
