@@ -45,6 +45,7 @@ jobs:
           Copy-Item LICENSE $out/LICENSE.txt
           Copy-Item THIRD-PARTY-NOTICES.md $out/
           Copy-Item README.md $out/
+          Copy-Item docs/X9Compressor-User-Manual.pdf $out/
           Compress-Archive -Path "$out/*" -DestinationPath "$out.zip"
 
       - uses: actions/upload-artifact@v4
@@ -85,6 +86,7 @@ jobs:
           cp LICENSE $out/LICENSE.txt
           cp THIRD-PARTY-NOTICES.md $out/
           cp README.md $out/
+          cp docs/X9Compressor-User-Manual.pdf $out/
           tar czf $out.tar.gz $out
 
       - uses: actions/upload-artifact@v4
@@ -112,6 +114,7 @@ jobs:
           tag="${TAG}"
           mv dist/X9Compressor-Windows.zip "dist/X9Compressor-${tag}-Windows-x64.zip"
           mv dist/X9Compressor-Linux-x86_64.tar.gz "dist/X9Compressor-${tag}-Linux-x86_64.tar.gz"
+          cp docs/X9Compressor-User-Manual.pdf "dist/X9Compressor-${tag}-User-Manual.pdf"
           ls -la dist
 
       - uses: softprops/action-gh-release@v2

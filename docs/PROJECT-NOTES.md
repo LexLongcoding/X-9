@@ -48,6 +48,7 @@ Optional stereo sidechain bus. MIDI input only for CC learn.
 | `Source/UI/Theme.*` | Colours, embedded fonts, knob / panel / LCD drawing (from YF-21) |
 | `Source/UI/Widgets.*` | Knob, ParamToggle, ParamCombo, LCD, meter, learn overlay (from YF-21) + GR LCD, GR meter, transfer curve, history |
 | `Source/UI/Panels.*` | INPUT, COMPRESSOR, TRANSFER // GR, SIDECHAIN, LOW END // 808, GR HISTORY, OUTPUT |
+| `docs/manual/make_manual.py` | Builds `docs/X9Compressor-User-Manual.pdf` (reads Parameters.h + FactoryPresets.h, crops panels from editor.png) |
 
 ## Testing
 - `Tests/dsp_test.cpp` (no JUCE) - 43 checks incl. every preset level-matched.
@@ -58,8 +59,9 @@ Optional stereo sidechain bus. MIDI input only for CC learn.
 ## Status at 2026-12-06
 - Linux Release VST3 + Standalone build (headless config) with zero warnings from our code; all tests pass;
   the VST3 loads in a host test, processes, round-trips state, opens its editor.
-- Not yet: Windows build (CI workflow included), a real DAW session, real audio hardware, a PDF manual.
+- User manual (21-page PDF, same layout as YF-21's) generated and included in the CI downloads.
+- Not yet: Windows build (CI workflow included), a real DAW session, real audio hardware.
 
 ## Possible next steps
 - Listen in a real DAW with YF-21 in front of it; adjust preset thresholds to YF-21's output level.
-- Lookahead option (would add latency), mid/side, a user manual like YF-21's.
+- Lookahead option (would add latency), mid/side.
